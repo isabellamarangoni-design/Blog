@@ -1,0 +1,401 @@
+body{
+    background-image: url(plano\ de\ fundo\ geral.jpg);
+    background-repeat: repeat;
+    background-position: center top;
+    background-size: 100% auto;
+    font-family: 'Poppins', sans-serif;
+}
+h1{
+    color: maroon;
+}
+h2{
+    color: darkolivegreen;
+}
+h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+}
+
+button{
+    background: rgb(172, 97, 97);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+button:hover{ 
+    background: bisque;
+    color: black;
+}
+button:active{ 
+    background: olive;
+    color: bisque;
+}
+.card{
+    width: 60px;
+    padding: 15px;
+    background-color: rgb(252, 246, 239);
+    border: 2px solid maroon;
+    border-radius: 10px;
+    text-align: center;
+    color: dimgray;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    margin: 25px auto;
+    gap: 20px;
+}
+/*.card {
+    width: 160px;
+    padding: 20px;
+    background-color: #fffaf5;
+    border: 1px solid #8b5268;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background-color: #f1dfe7;
+}
+
+.card a {
+    text-decoration: none;
+    color: #8b5268;
+}*/
+a{
+    color: dimgray;
+}
+.blocos{
+    background-color: white;
+    border: 3px solid maroon;
+    border-radius: 10px;
+    margin: 60px;
+    padding: 20px;
+    overflow: hidden;
+    /*animation: subir 1s ease;*/
+    box-shadow: 0 4px 12px rgba(100, 40, 50, 0.12);
+}
+.blocos-musica{
+    background-color: white;
+    border: 3px solid maroon;
+    border-radius: 10px;
+    margin: 60px;
+    padding: 20px;
+    overflow: scroll;
+    max-height: 180px;
+}
+.rodape{
+    background-color: rgb(172, 97, 97);
+    text-align: center;
+    color: beige;
+    padding: 5px;
+    position: sticky;
+    bottom: 0;
+}
+.inicio{
+    /*background-color: rgb(245, 236, 220);*/
+    background: linear-gradient(
+        90deg,
+        rgb(252, 237, 211),
+        rgb(255, 250, 245),
+        rgb(252, 237, 211)
+    );
+    padding: 20px;
+    margin-top: 0;
+    position: sticky;
+    top: 0;
+    animation: aumentar 2s infinite;
+}
+.avaliacao {
+    text-align: center;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 600px;
+    border-radius: 15px;
+    background-color: rgb(209, 162, 162);
+}
+.avaliacao h2, .resumo h2 {
+    color: #8b5268;
+}
+.avaliacao p {
+    color: #765c66;
+}
+.avaliacao form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.avaliacao textarea {
+    padding: 12px;
+    border: 1px solid #d9bdc8;
+    border-radius: 10px;
+    resize: vertical;
+    min-height: 90px;
+    font-family: inherit;
+    background-color: #fffafa;
+}
+.avaliacao textarea:hover{
+    background-color: #ffeff6;
+}
+
+.botoes button {
+    padding: 9px 20px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgba(172, 97, 97, 0.925);
+    color: white;
+    cursor: pointer;
+}
+.botoes button:hover {
+    background-color: #865269;
+}
+.resumo {
+    margin: 35px auto;
+    padding: 20px;
+    text-align: center;
+}
+.tabela-container {
+    overflow: auto;
+}
+.resumo table {
+    width: 85%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #fffafa;
+    border-radius: 12px;
+    overflow: hidden;
+}
+.resumo th {
+    background-color:rgb(172, 97, 97);
+    color: white;
+    padding: 15px;
+}
+.resumo td {
+    padding: 14px;
+    color: #624b55;
+    border-bottom: 1px solid #ead9df;
+}
+.resumo tr:nth-child(even) {
+    background-color: #f8eef2;
+}
+.resumo tr:hover {
+    background-color: #f1dfe7;
+}
+.blocos img {
+    transition: transform 0.3s ease;
+}
+
+.blocos img:hover {
+    transform: scale(1.08);
+}
+.card {
+    transition: transform 0.3s ease;
+    box-shadow: 0 3px 8px rgba(100, 40, 50, 0.12);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 14px rgba(100, 40, 50, 0.20);
+}
+.botoes button {
+    transition: background-color 0.4s ease;
+}
+
+.botoes button:hover {
+    background-color: #865269;
+}
+.resumo tr {
+    transition: background-color 0.3s ease;
+}
+
+.resumo tr:hover {
+    background-color: #f1dfe7;
+}
+@keyframes aumentar{
+    0%{transform: scale(1);}
+    50%{transform: scale(1.5);}
+    100%{transform: scale(1);}
+}
+/*@keyframes subir {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}*/
+.card {
+    transition: transform 0.4s ease;
+}
+
+.card:hover {
+    transform: rotate(5deg);
+}
+
+/* CURIOSIDADES SOBRE MIM */
+
+.curiosidades {
+    margin: 50px 60px;
+    padding: 30px;
+    background-color: rgb(250, 241, 235);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.curiosidades h2 {
+    color: maroon;
+    font-family: Georgia, serif;
+    margin-bottom: 10px;
+}
+
+.subtitulo-curiosidades {
+    color: #79545b;
+    margin-bottom: 30px;
+}
+
+.container-curiosidades {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card-curiosidade {
+    background-color: white;
+    border: 1px solid #d9baba;
+    border-radius: 12px;
+    padding: 25px 15px;
+
+    box-shadow: 0 4px 10px rgba(100, 40, 50, 0.10);
+
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-curiosidade:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 15px rgba(100, 40, 50, 0.18);
+}
+
+.icone {
+    font-size: 30px;
+    color: #a45c6c;
+}
+
+.card-curiosidade h3 {
+    color: maroon;
+    font-family: Georgia, serif;
+    margin: 12px 0;
+}
+
+.card-curiosidade p {
+    color: #70585b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 800px) {
+    .container-curiosidades {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .curiosidades {
+        margin: 30px 20px;
+    }
+}
+
+@media (max-width: 500px) {
+    .container-curiosidades {
+        grid-template-columns: 1fr;
+    }
+}
+.frase-dia {
+    background-color: rgb(250, 241, 235);
+    padding: 30px;
+    margin: 30px auto;
+    border-radius: 15px;
+    text-align: center;
+    max-width: 800px;
+}
+
+.frase-dia p {
+    color: #8b4557;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 18px;
+}
+
+
+
+
+
+
+/*.curriculo {
+    width: 80%;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fffaf7;
+    border: 2px solid maroon;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+.cv-header {
+    text-align: center;
+    border-bottom: 1px solid #d8b8c3;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+.cv-header h1 {
+    color: maroon;
+    font-family: 'Playfair Display', serif;
+}
+
+.cv-header p {
+    color: #795665;
+}
+
+.curriculo section {
+    margin-bottom: 25px;
+}
+
+.curriculo h2 {
+    color: maroon;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    border-bottom: 1px solid #ead6dd;
+    padding-bottom: 5px;
+}
+
+.curriculo p,
+.curriculo li {
+    color: #51434a;
+    line-height: 1.7;
+}
+
+.curriculo ul {
+    padding-left: 25px;
+}
+
+.cv-nav-title {
+    text-align: center;
+    color: maroon;
+    font-family: 'Playfair Display', serif;
+}
+
+@media (max-width: 600px) {
+    .curriculo {
+        width: 94%;
+        padding: 18px;
+    }
+
+    .cv-header h1 {
+        font-size: 24px;
+    }
+}*/

@@ -1,0 +1,322 @@
+/* ==============================
+   1. CONFIGURAÇÕES GERAIS
+================================ */
+
+body {
+    background-image: url("plano de fundo geral.jpg");
+    background-repeat: repeat;
+    background-position: center top;
+    background-size: 100% auto;
+    font-family: 'Poppins', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: 'Playfair Display', serif;
+}
+
+h1 {
+    color: maroon;
+}
+
+h2 {
+    color: darkolivegreen;
+}
+
+a {
+    color: dimgray;
+}
+
+
+/* ==============================
+   2. CABEÇALHO E RODAPÉ
+================================ */
+
+.inicio {
+    background-color: rgb(245, 236, 220);
+    padding: 20px;
+    margin-top: 0;
+    position: sticky;
+    top: 0;
+}
+
+.rodape {
+    background-color: rgb(172, 97, 97);
+    text-align: center;
+    color: beige;
+    padding: 5px;
+    position: sticky;
+    bottom: 0;
+}
+
+
+/* ==============================
+   3. CARDS DE NAVEGAÇÃO
+================================ */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    margin: 25px auto;
+    gap: 20px;
+}
+
+.card {
+    width: 60px;
+    padding: 15px;
+    background-color: rgb(252, 246, 239);
+    border: 2px solid maroon;
+    border-radius: 10px;
+    text-align: center;
+    color: dimgray;
+
+    /* TRANSITION: suaviza o movimento do card */
+    transition: transform 0.3s ease;
+}
+
+/* TRANSFORM 1: move o card um pouco para cima */
+.card:hover {
+    transform: translateY(-8px);
+}
+
+
+/* ==============================
+   4. BLOCOS DE CONTEÚDO E GALERIA
+================================ */
+
+.blocos {
+    background-color: white;
+    border: 3px solid maroon;
+    border-radius: 10px;
+    margin: 60px;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.blocos img {
+    /* TRANSITION: suaviza o aumento da imagem */
+    transition: transform 0.3s ease;
+}
+
+/* TRANSFORM 2: aumenta a imagem ao passar o mouse */
+.blocos img:hover {
+    transform: scale(1.08);
+}
+
+.blocos-musica {
+    background-color: white;
+    border: 3px solid maroon;
+    border-radius: 10px;
+    margin: 60px;
+    padding: 20px;
+    overflow: scroll;
+    max-height: 180px;
+}
+
+
+/* ==============================
+   5. BOTÕES
+================================ */
+
+button {
+    background: rgb(172, 97, 97);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: bisque;
+    color: black;
+}
+
+button:active {
+    background: olive;
+    color: bisque;
+}
+
+.botoes button {
+    padding: 9px 20px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgba(172, 97, 97, 0.925);
+    color: white;
+    cursor: pointer;
+
+    /* TRANSITION 1: suaviza a mudança da cor */
+    transition: background-color 0.4s ease;
+}
+
+.botoes button:hover {
+    background-color: #865269;
+}
+
+
+/* ==============================
+   6. AVALIAÇÃO DO BLOG
+================================ */
+
+.avaliacao {
+    text-align: center;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 600px;
+    border-radius: 15px;
+    background-color: rgb(209, 162, 162);
+}
+
+.avaliacao h2,
+.resumo h2 {
+    color: #8b5268;
+}
+
+.avaliacao p {
+    color: #765c66;
+}
+
+.avaliacao form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.avaliacao textarea {
+    padding: 12px;
+    border: 1px solid #d9bdc8;
+    border-radius: 10px;
+    resize: vertical;
+    min-height: 90px;
+    font-family: inherit;
+    background-color: #fffafa;
+}
+
+.avaliacao textarea:hover {
+    background-color: #ffeff6;
+}
+
+
+/* ==============================
+   7. TABELA / RESUMO
+================================ */
+
+.resumo {
+    margin: 35px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.tabela-container {
+    overflow: auto;
+}
+
+.resumo table {
+    width: 85%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #fffafa;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.resumo th {
+    background-color: rgb(172, 97, 97);
+    color: white;
+    padding: 15px;
+}
+
+.resumo td {
+    padding: 14px;
+    color: #624b55;
+    border-bottom: 1px solid #ead9df;
+}
+
+.resumo tr:nth-child(even) {
+    background-color: #f8eef2;
+}
+
+/* TRANSITION 2: suaviza a mudança de fundo das linhas */
+.resumo tr {
+    transition: background-color 0.3s ease;
+}
+
+.resumo tr:hover {
+    background-color: #f1dfe7;
+}
+
+
+/* ==============================
+   8. ESTILOS DO CURRÍCULO (OPCIONAL)
+   Estão comentados para não serem aplicados.
+   Retire os comentários se quiser ativá-los.
+================================ */
+
+/*
+.curriculo {
+    width: 80%;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fffaf7;
+    border: 2px solid maroon;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+.cv-header {
+    text-align: center;
+    border-bottom: 1px solid #d8b8c3;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+.cv-header h1 {
+    color: maroon;
+    font-family: 'Playfair Display', serif;
+}
+
+.cv-header p {
+    color: #795665;
+}
+
+.curriculo section {
+    margin-bottom: 25px;
+}
+
+.curriculo h2 {
+    color: maroon;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    border-bottom: 1px solid #ead6dd;
+    padding-bottom: 5px;
+}
+
+.curriculo p,
+.curriculo li {
+    color: #51434a;
+    line-height: 1.7;
+}
+
+.curriculo ul {
+    padding-left: 25px;
+}
+
+.cv-nav-title {
+    text-align: center;
+    color: maroon;
+    font-family: 'Playfair Display', serif;
+}
+
+@media (max-width: 600px) {
+    .curriculo {
+        width: 94%;
+        padding: 18px;
+    }
+
+    .cv-header h1 {
+        font-size: 24px;
+    }
+}
+*/
